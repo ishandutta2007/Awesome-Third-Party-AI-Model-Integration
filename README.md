@@ -1,4 +1,13 @@
-# Awesome-Third-Party-AI-Model-Integration
+![Awesome Third-Party AI Model Integration Banner](assets/banner.svg)
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Third-Party-AI-Model-Integration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Third-Party-AI-Model-Integration?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome-Third-Party-AI-Model-Integration
 
 ## Top Third-Party AI Model Integration Tools Ecosystem
 
@@ -28,79 +37,34 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global AI model integration, LLM gateway, and inference orchestration market is estimated at **$15B–$25B+** in 2026 and growing rapidly as enterprises adopt multi-model architectures. The sector is **moderately fragmented** rather than winner-take-all: hyperscalers (Google, AWS) and frontier labs (Anthropic, OpenAI) anchor hosted APIs, while specialized inference providers and open-source gateways compete on latency, cost routing, and self-hosting flexibility.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Palantir Foundry (External Model Integration)](https://palantir.com)**  
-
-  Enterprise AI platform (AIP) enabling organizations to register, govern, and orchestrate external third-party LLMs and custom models directly inside Ontology workflows.
-
-
-
-- **[OpenAI API](https://openai.com)**  
-
-  Leading commercial AI API platform providing access to GPT, reasoning, embedding, audio, and vision models with structured outputs and tool-calling capabilities.
-
-
-
-- **[Anthropic API](https://anthropic.com)**  
-
-  Enterprise AI API offering access to Claude models with extended context windows, prompt caching, tool use, and safety-focused alignment.
-
-
-
-- **[Google Cloud Vertex AI](https://google.com)**  
-
-  Unified managed AI platform providing a Model Garden of Gemini, Anthropic Claude, and open-weights models with enterprise MLOps and grounding tools.
-
-
-
-- **[Amazon Bedrock](https://amazon.com)**  
-
-  Fully managed serverless service offering unified API access to foundation models from Anthropic, Meta, Mistral, Cohere, Amazon Nova, and AI21 Labs.
-
-
-
-- **[Cohere](https://cohere.com)**  
-
-  Enterprise-focused AI platform delivering Command generative models, Embed multilingual vectors, and Rerank retrieval models with private cloud deployment options.
-
-
-
-- **[Hugging Face (Inference Endpoints & Hub)](https://huggingface.co)**  
-
-  Central AI model hub and managed inference platform hosting hundreds of thousands of open-source models with serverless and dedicated GPU endpoints.
-
-
-
-- **[Together AI](https://together.ai)**  
-
-  Cloud AI acceleration platform offering fast inference, fine-tuning, and custom GPU clusters for leading open-weights models via OpenAI-compatible APIs.
-
-
-
-- **[Fireworks AI](https://fireworks.ai)**  
-
-  High-speed generative AI inference platform optimizing open-source LLMs and multimodal models with low-latency serverless and dedicated deployments.
-
-
-
-- **[Replicate](https://replicate.com)**  
-
-  Cloud API platform enabling developers to run, fine-tune, and scale thousands of community open-source image, video, audio, and language models.
+| Platform | Description | Starting Price | Free Tier Limit | Company Size (Valuation / Market Cap) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Cloud Vertex AI](https://google.com)** | Unified managed AI platform providing a Model Garden of Gemini, Anthropic Claude, and open-weights models with enterprise MLOps and grounding tools. | Pay-as-you-go; Gemini Flash/token-based billing (e.g., ~$0.075/1M input tokens) + hourly GPU/TPU compute | $300 free trial credits for 90 days for new customers + Always Free tier monthly caps | ~$3.6T market cap ($402.8B FY25 revenue) |
+| **[Amazon Bedrock](https://amazon.com)** | Fully managed serverless service offering unified API access to foundation models from Anthropic, Meta, Mistral, Cohere, Amazon Nova, and AI21 Labs. | Starts at $0.035/1M input tokens (Amazon Nova Micro) | Up to $200 AWS Free Tier credits ($100 on sign-up + $100 via tasks) valid for up to 6 months | ~$2.8T market cap ($716.9B FY25 revenue) |
+| **[Anthropic API](https://anthropic.com)** | Enterprise AI API offering access to Claude models with extended context windows, prompt caching, tool use, and safety-focused alignment. | Starts at $0.10/1M input tokens & $0.50/1M output tokens (Claude Haiku 5.5) | No standing free tier; $100–$500/mo API credits bundled with paid Claude Max/Ultra/Team plans or $5–$1,000+ startup/promo grants | ~$1.5T post-IPO valuation |
+| **[OpenAI API](https://openai.com)** | Leading commercial AI API platform providing access to GPT, reasoning, embedding, audio, and vision models with structured outputs and tool-calling capabilities. | Build Tier unlocked at $5 prepaid credit purchase; per-token billing (e.g., ~$0.15/1M input tokens on mini models) | Free Tier capped at $100/month spend limit in supported regions (no automatic signup credits; $20–$500/mo credits for ChatGPT Pro/Business) | ~$852B valuation |
+| **[Palantir Foundry (External Model Integration)](https://palantir.com)** | Enterprise AI platform (AIP) enabling organizations to register, govern, and orchestrate external third-party LLMs and custom models directly inside Ontology workflows. | Enterprise contract pricing; individual Developer Tier is $0/month | Free-forever Developer Tier with hard-coded throttled storage, data ingestion, and compute limits | ~$430B market cap ($4.5B FY25 revenue) |
+| **[Cohere](https://cohere.com)** | Enterprise-focused AI platform delivering Command generative models, Embed multilingual vectors, and Rerank retrieval models with private cloud deployment options. | Starts at $0.15/1M input tokens & $0.60/1M output tokens (Command R); Embed at $0.10/1M tokens | Free-forever Trial Key capped at 1,000 API calls/month (20 RPM Chat, 10 RPM Rerank, 2,000/min Embed) | ~$20B–$25.5B valuation |
+| **[Fireworks AI](https://fireworks.ai)** | High-speed generative AI inference platform optimizing open-source LLMs and multimodal models with low-latency serverless and dedicated deployments. | Starts at $0.05/1M input tokens & $0.20/1M output tokens (flash/small open models) | Free trial credits granted upon sign-up for serverless endpoint testing (no credit card required upfront) | ~$17.5B valuation |
+| **[Hugging Face (Inference Endpoints & Hub)](https://huggingface.co)** | Central AI model hub and managed inference platform hosting hundreds of thousands of open-source models with serverless and dedicated GPU endpoints. | PRO plan at $9/month; dedicated Inference Endpoints start at ~$0.032/hr (CPU) and ~$0.50/hr (GPU) | Free Hub account with rate-limited serverless inference; $2/mo included compute credits on $9/mo PRO plan (no free dedicated endpoints) | $12.9B (acquired by Nvidia) |
+| **[Together AI](https://together.ai)** | Cloud AI acceleration platform offering fast inference, fine-tuning, and custom GPU clusters for leading open-weights models via OpenAI-compatible APIs. | Starts at $0.15/1M input tokens & $0.50/1M output tokens ($5–$15 minimum initial deposit) | No self-serve free trial credits; free credits available only via application-based startup accelerator programs | ~$8.3B valuation |
+| **[Replicate](https://replicate.com)** | Cloud API platform enabling developers to run, fine-tune, and scale thousands of community open-source image, video, audio, and language models. | Starts at $0.000025/sec ($0.09/hr) for CPU and $0.000225/sec ($0.81/hr) for Nvidia T4 GPU; ~$0.003/image (FLUX Schnell) | Limited free playground runs in browser; no recurring free tier (failed public prediction runs are not billed) | ~$350M pre-acquisition valuation (acquired by Cloudflare) |
 
 
 
@@ -250,7 +214,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -268,7 +232,17 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Third-Party-AI-Model-Integration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Third-Party-AI-Model-Integration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! 🙏 If you find it helpful, please consider **starring** ⭐, **forking** 🍴, and **sharing** 📢 this repository with your network.
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Sponsor%20on%20GitHub-ff69b4?style=for-the-badge&logo=github-sponsors" alt="Sponsor on GitHub"/></a>
+
+## ⚠️ Disclaimer
 
 
 
