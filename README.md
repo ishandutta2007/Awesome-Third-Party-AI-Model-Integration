@@ -110,6 +110,12 @@ The global AI model integration, LLM gateway, and inference orchestration market
 
 
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)**  
+
+  Open-source (MIT), self-hosted AI API gateway and token relay written in Go (Kratos) with a React console. Provides OpenAI and Anthropic compatibility with cross-protocol conversion, multi-upstream key pools with automatic failover, per-key RPM/TPM rate limits, and prepaid usage billing.
+
+
+
 - **[vLLM](https://github.com)**  
 
   High-throughput, memory-efficient open-source LLM inference and serving engine powered by PagedAttention with an OpenAI-compatible REST API server.
